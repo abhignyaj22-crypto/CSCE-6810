@@ -1,0 +1,9 @@
+test_clipped_slope (test_audit.DiagnosticTests.test_clipped_slope) ... ok
+test_known_slope (test_audit.DiagnosticTests.test_known_slope) ... ok
+test_ties (test_audit.DiagnosticTests.test_ties) ... ok
+test_weighted_median_against_grid (test_audit.DiagnosticTests.test_weighted_median_against_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.107s
+
+OK

@@ -1,0 +1,324 @@
+test_assembly (test_final_pipeline.TestEvidence.test_assembly) ... Switched to a new branch 'research/geometric-field'
+[clone] source=/tmp/tmp3p4i_f70/source target=/tmp/tmp3p4i_f70/.marrowp-f6lqj7e6/repo
+Cloning into '/tmp/tmp3p4i_f70/.marrowp-f6lqj7e6/repo'...
+done.
+[branch] main sha=3e29fb68b71fff3bfb5733862702ade6fed72a86 blobs=2
+[branch] research/geometric-field sha=0b0b52858b7bc9285bd62eca21b2ef9f0beb9d38 blobs=3
+[compare] main main_only_or_missing=0 differing=0
+[compare] research/geometric-field main_only_or_missing=0 differing=0
+HEAD is now at 0b0b528 model
+Switched to a new branch 'final/proposal-aligned'
+[assemble] base=0b0b52858b7bc9285bd62eca21b2ef9f0beb9d38 preserved_branch_snapshots=2 overlay_files=3
+[complete] repository=/tmp/tmp3p4i_f70/out remote_unchanged=true
+ok
+test_full_fixture (test_final_pipeline.TestEvidence.test_full_fixture) ... [cache] anchors=60 groups=6 slides=6 counts=(60, 3, 6) targets=(60, 3, 6) fixture=True
+[target] scale_depth_median=[115.0, 225.0, 340.0] nonzero_targets=[[60, 35, 60, 60, 60, 60], [60, 48, 60, 60, 60, 60], [60, 52, 60, 60, 60, 60]]
+[fold] 0 train_groups=4 test_groups=2 train_anchors=40 test_anchors=20
+[features] radius=0 train=20 heldout=20 morphology_dim=4 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.587119
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.573548
+[inner] model=composition alpha=10 groups=2 primary_mae=0.576091
+[inner] model=composition alpha=100 groups=2 primary_mae=0.573052
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.543540
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.563155
+[inner] model=control alpha=10 groups=2 primary_mae=0.588080
+[inner] model=control alpha=100 groups=2 primary_mae=0.574249
+[inner] model=combined alpha=10 groups=2 primary_mae=0.558208
+[inner] model=combined alpha=100 groups=2 primary_mae=0.565659
+[features] radius=0 train=20 heldout=20 morphology_dim=4 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.535112
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.523722
+[inner] model=composition alpha=10 groups=2 primary_mae=0.552999
+[inner] model=composition alpha=100 groups=2 primary_mae=0.526018
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.513912
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.523533
+[inner] model=control alpha=10 groups=2 primary_mae=0.536796
+[inner] model=control alpha=100 groups=2 primary_mae=0.521648
+[inner] model=combined alpha=10 groups=2 primary_mae=0.537464
+[inner] model=combined alpha=100 groups=2 primary_mae=0.517373
+[select] radius=0 seed=7 penalties={'geometry': 100.0, 'composition': 100.0, 'morphology': 10.0, 'control': 100.0, 'combined': 100.0, 'permuted_morphology': 10.0, 'constant': None}
+[features] radius=0 train=40 heldout=20 morphology_dim=4 control_dim=4
+[predict] fold=0 seed=7 radius=0 model=constant output=(20, 6) primary_mae=0.751099
+[predict] fold=0 seed=7 radius=0 model=geometry output=(20, 6) primary_mae=0.688884
+[predict] fold=0 seed=7 radius=0 model=composition output=(20, 6) primary_mae=0.706222
+[predict] fold=0 seed=7 radius=0 model=morphology output=(20, 6) primary_mae=0.638070
+[predict] fold=0 seed=7 radius=0 model=control output=(20, 6) primary_mae=0.697091
+[predict] fold=0 seed=7 radius=0 model=combined output=(20, 6) primary_mae=0.668524
+[predict] fold=0 seed=7 radius=0 model=permuted_morphology output=(20, 6) primary_mae=0.625324
+[features] radius=30 train=20 heldout=20 morphology_dim=8 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.346240
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.346611
+[inner] model=composition alpha=10 groups=2 primary_mae=0.311503
+[inner] model=composition alpha=100 groups=2 primary_mae=0.333753
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.364149
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.347658
+[inner] model=control alpha=10 groups=2 primary_mae=0.318655
+[inner] model=control alpha=100 groups=2 primary_mae=0.333746
+[inner] model=combined alpha=10 groups=2 primary_mae=0.353400
+[inner] model=combined alpha=100 groups=2 primary_mae=0.335742
+[features] radius=30 train=20 heldout=20 morphology_dim=8 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.334277
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.332444
+[inner] model=composition alpha=10 groups=2 primary_mae=0.285248
+[inner] model=composition alpha=100 groups=2 primary_mae=0.317475
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.348259
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.324435
+[inner] model=control alpha=10 groups=2 primary_mae=0.288304
+[inner] model=control alpha=100 groups=2 primary_mae=0.318351
+[inner] model=combined alpha=10 groups=2 primary_mae=0.302791
+[inner] model=combined alpha=100 groups=2 primary_mae=0.309257
+[select] radius=30 seed=7 penalties={'geometry': 100.0, 'composition': 10.0, 'morphology': 100.0, 'control': 10.0, 'combined': 100.0, 'permuted_morphology': 100.0, 'constant': None}
+[features] radius=30 train=40 heldout=20 morphology_dim=8 control_dim=4
+[predict] fold=0 seed=7 radius=30 model=constant output=(20, 6) primary_mae=0.554871
+[predict] fold=0 seed=7 radius=30 model=geometry output=(20, 6) primary_mae=0.554782
+[predict] fold=0 seed=7 radius=30 model=composition output=(20, 6) primary_mae=0.568461
+[predict] fold=0 seed=7 radius=30 model=morphology output=(20, 6) primary_mae=0.537364
+[predict] fold=0 seed=7 radius=30 model=control output=(20, 6) primary_mae=0.567363
+[predict] fold=0 seed=7 radius=30 model=combined output=(20, 6) primary_mae=0.537582
+[predict] fold=0 seed=7 radius=30 model=permuted_morphology output=(20, 6) primary_mae=0.524828
+[features] radius=64 train=20 heldout=20 morphology_dim=11 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.326167
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.318568
+[inner] model=composition alpha=10 groups=2 primary_mae=0.286432
+[inner] model=composition alpha=100 groups=2 primary_mae=0.306840
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.302460
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.300924
+[inner] model=control alpha=10 groups=2 primary_mae=0.295289
+[inner] model=control alpha=100 groups=2 primary_mae=0.308950
+[inner] model=combined alpha=10 groups=2 primary_mae=0.305578
+[inner] model=combined alpha=100 groups=2 primary_mae=0.295322
+[features] radius=64 train=20 heldout=20 morphology_dim=11 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.334425
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.330803
+[inner] model=composition alpha=10 groups=2 primary_mae=0.301273
+[inner] model=composition alpha=100 groups=2 primary_mae=0.320048
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.336252
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.315836
+[inner] model=control alpha=10 groups=2 primary_mae=0.301255
+[inner] model=control alpha=100 groups=2 primary_mae=0.321045
+[inner] model=combined alpha=10 groups=2 primary_mae=0.334900
+[inner] model=combined alpha=100 groups=2 primary_mae=0.304945
+[select] radius=64 seed=7 penalties={'geometry': 100.0, 'composition': 10.0, 'morphology': 100.0, 'control': 10.0, 'combined': 100.0, 'permuted_morphology': 100.0, 'constant': None}
+[features] radius=64 train=40 heldout=20 morphology_dim=11 control_dim=4
+[predict] fold=0 seed=7 radius=64 model=constant output=(20, 6) primary_mae=0.420774
+[predict] fold=0 seed=7 radius=64 model=geometry output=(20, 6) primary_mae=0.426975
+[predict] fold=0 seed=7 radius=64 model=composition output=(20, 6) primary_mae=0.397713
+[predict] fold=0 seed=7 radius=64 model=morphology output=(20, 6) primary_mae=0.419829
+[predict] fold=0 seed=7 radius=64 model=control output=(20, 6) primary_mae=0.390649
+[predict] fold=0 seed=7 radius=64 model=combined output=(20, 6) primary_mae=0.394988
+[predict] fold=0 seed=7 radius=64 model=permuted_morphology output=(20, 6) primary_mae=0.405384
+[fold] 1 train_groups=4 test_groups=2 train_anchors=40 test_anchors=20
+[features] radius=0 train=20 heldout=20 morphology_dim=4 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.610910
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.652343
+[inner] model=composition alpha=10 groups=2 primary_mae=0.661875
+[inner] model=composition alpha=100 groups=2 primary_mae=0.665233
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.599395
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.641199
+[inner] model=control alpha=10 groups=2 primary_mae=0.610932
+[inner] model=control alpha=100 groups=2 primary_mae=0.651963
+[inner] model=combined alpha=10 groups=2 primary_mae=0.559795
+[inner] model=combined alpha=100 groups=2 primary_mae=0.629556
+[features] radius=0 train=20 heldout=20 morphology_dim=4 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.540139
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.560919
+[inner] model=composition alpha=10 groups=2 primary_mae=0.566414
+[inner] model=composition alpha=100 groups=2 primary_mae=0.567984
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.538067
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.558216
+[inner] model=control alpha=10 groups=2 primary_mae=0.547149
+[inner] model=control alpha=100 groups=2 primary_mae=0.561256
+[inner] model=combined alpha=10 groups=2 primary_mae=0.541345
+[inner] model=combined alpha=100 groups=2 primary_mae=0.553747
+[select] radius=0 seed=7 penalties={'geometry': 10.0, 'composition': 10.0, 'morphology': 10.0, 'control': 10.0, 'combined': 10.0, 'permuted_morphology': 10.0, 'constant': None}
+[features] radius=0 train=40 heldout=20 morphology_dim=4 control_dim=4
+[predict] fold=1 seed=7 radius=0 model=constant output=(20, 6) primary_mae=0.945757
+[predict] fold=1 seed=7 radius=0 model=geometry output=(20, 6) primary_mae=0.575671
+[predict] fold=1 seed=7 radius=0 model=composition output=(20, 6) primary_mae=0.608714
+[predict] fold=1 seed=7 radius=0 model=morphology output=(20, 6) primary_mae=0.562298
+[predict] fold=1 seed=7 radius=0 model=control output=(20, 6) primary_mae=0.583898
+[predict] fold=1 seed=7 radius=0 model=combined output=(20, 6) primary_mae=0.566580
+[predict] fold=1 seed=7 radius=0 model=permuted_morphology output=(20, 6) primary_mae=0.591444
+[features] radius=30 train=20 heldout=20 morphology_dim=8 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.554246
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.554739
+[inner] model=composition alpha=10 groups=2 primary_mae=0.569586
+[inner] model=composition alpha=100 groups=2 primary_mae=0.558215
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.527628
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.542912
+[inner] model=control alpha=10 groups=2 primary_mae=0.567980
+[inner] model=control alpha=100 groups=2 primary_mae=0.558008
+[inner] model=combined alpha=10 groups=2 primary_mae=0.539170
+[inner] model=combined alpha=100 groups=2 primary_mae=0.544601
+[features] radius=30 train=20 heldout=20 morphology_dim=8 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.309267
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.307455
+[inner] model=composition alpha=10 groups=2 primary_mae=0.324399
+[inner] model=composition alpha=100 groups=2 primary_mae=0.311225
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.328304
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.297646
+[inner] model=control alpha=10 groups=2 primary_mae=0.326273
+[inner] model=control alpha=100 groups=2 primary_mae=0.311737
+[inner] model=combined alpha=10 groups=2 primary_mae=0.369452
+[inner] model=combined alpha=100 groups=2 primary_mae=0.304706
+[select] radius=30 seed=7 penalties={'geometry': 100.0, 'composition': 100.0, 'morphology': 100.0, 'control': 100.0, 'combined': 100.0, 'permuted_morphology': 100.0, 'constant': None}
+[features] radius=30 train=40 heldout=20 morphology_dim=8 control_dim=4
+[predict] fold=1 seed=7 radius=30 model=constant output=(20, 6) primary_mae=0.346732
+[predict] fold=1 seed=7 radius=30 model=geometry output=(20, 6) primary_mae=0.346388
+[predict] fold=1 seed=7 radius=30 model=composition output=(20, 6) primary_mae=0.338727
+[predict] fold=1 seed=7 radius=30 model=morphology output=(20, 6) primary_mae=0.348065
+[predict] fold=1 seed=7 radius=30 model=control output=(20, 6) primary_mae=0.338475
+[predict] fold=1 seed=7 radius=30 model=combined output=(20, 6) primary_mae=0.340348
+[predict] fold=1 seed=7 radius=30 model=permuted_morphology output=(20, 6) primary_mae=0.361556
+[features] radius=64 train=20 heldout=20 morphology_dim=11 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.424460
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.427740
+[inner] model=composition alpha=10 groups=2 primary_mae=0.399749
+[inner] model=composition alpha=100 groups=2 primary_mae=0.411343
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.434565
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.424539
+[inner] model=control alpha=10 groups=2 primary_mae=0.391471
+[inner] model=control alpha=100 groups=2 primary_mae=0.410099
+[inner] model=combined alpha=10 groups=2 primary_mae=0.365258
+[inner] model=combined alpha=100 groups=2 primary_mae=0.402093
+[features] radius=64 train=20 heldout=20 morphology_dim=11 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.352666
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.336604
+[inner] model=composition alpha=10 groups=2 primary_mae=0.323062
+[inner] model=composition alpha=100 groups=2 primary_mae=0.321545
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.373226
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.337545
+[inner] model=control alpha=10 groups=2 primary_mae=0.298315
+[inner] model=control alpha=100 groups=2 primary_mae=0.322068
+[inner] model=combined alpha=10 groups=2 primary_mae=0.321785
+[inner] model=combined alpha=100 groups=2 primary_mae=0.325338
+[select] radius=64 seed=7 penalties={'geometry': 100.0, 'composition': 10.0, 'morphology': 100.0, 'control': 10.0, 'combined': 10.0, 'permuted_morphology': 100.0, 'constant': None}
+[features] radius=64 train=40 heldout=20 morphology_dim=11 control_dim=4
+[predict] fold=1 seed=7 radius=64 model=constant output=(20, 6) primary_mae=0.308068
+[predict] fold=1 seed=7 radius=64 model=geometry output=(20, 6) primary_mae=0.318016
+[predict] fold=1 seed=7 radius=64 model=composition output=(20, 6) primary_mae=0.295262
+[predict] fold=1 seed=7 radius=64 model=morphology output=(20, 6) primary_mae=0.320125
+[predict] fold=1 seed=7 radius=64 model=control output=(20, 6) primary_mae=0.306923
+[predict] fold=1 seed=7 radius=64 model=combined output=(20, 6) primary_mae=0.341444
+[predict] fold=1 seed=7 radius=64 model=permuted_morphology output=(20, 6) primary_mae=0.317246
+[fold] 2 train_groups=4 test_groups=2 train_anchors=40 test_anchors=20
+[features] radius=0 train=20 heldout=20 morphology_dim=4 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.700823
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.723851
+[inner] model=composition alpha=10 groups=2 primary_mae=0.773318
+[inner] model=composition alpha=100 groups=2 primary_mae=0.741588
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.690418
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.716110
+[inner] model=control alpha=10 groups=2 primary_mae=0.762974
+[inner] model=control alpha=100 groups=2 primary_mae=0.734994
+[inner] model=combined alpha=10 groups=2 primary_mae=0.720864
+[inner] model=combined alpha=100 groups=2 primary_mae=0.721075
+[features] radius=0 train=20 heldout=20 morphology_dim=4 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.598316
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.614764
+[inner] model=composition alpha=10 groups=2 primary_mae=0.633868
+[inner] model=composition alpha=100 groups=2 primary_mae=0.623958
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.583438
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.607707
+[inner] model=control alpha=10 groups=2 primary_mae=0.614590
+[inner] model=control alpha=100 groups=2 primary_mae=0.618295
+[inner] model=combined alpha=10 groups=2 primary_mae=0.595007
+[inner] model=combined alpha=100 groups=2 primary_mae=0.606979
+[select] radius=0 seed=7 penalties={'geometry': 10.0, 'composition': 100.0, 'morphology': 10.0, 'control': 100.0, 'combined': 10.0, 'permuted_morphology': 10.0, 'constant': None}
+[features] radius=0 train=40 heldout=20 morphology_dim=4 control_dim=4
+[predict] fold=2 seed=7 radius=0 model=constant output=(20, 6) primary_mae=0.517855
+[predict] fold=2 seed=7 radius=0 model=geometry output=(20, 6) primary_mae=0.526674
+[predict] fold=2 seed=7 radius=0 model=composition output=(20, 6) primary_mae=0.547002
+[predict] fold=2 seed=7 radius=0 model=morphology output=(20, 6) primary_mae=0.520906
+[predict] fold=2 seed=7 radius=0 model=control output=(20, 6) primary_mae=0.535879
+[predict] fold=2 seed=7 radius=0 model=combined output=(20, 6) primary_mae=0.510585
+[predict] fold=2 seed=7 radius=0 model=permuted_morphology output=(20, 6) primary_mae=0.515453
+[features] radius=30 train=20 heldout=20 morphology_dim=8 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.556155
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.555247
+[inner] model=composition alpha=10 groups=2 primary_mae=0.563933
+[inner] model=composition alpha=100 groups=2 primary_mae=0.557524
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.541972
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.547707
+[inner] model=control alpha=10 groups=2 primary_mae=0.565155
+[inner] model=control alpha=100 groups=2 primary_mae=0.557856
+[inner] model=combined alpha=10 groups=2 primary_mae=0.573986
+[inner] model=combined alpha=100 groups=2 primary_mae=0.548624
+[features] radius=30 train=20 heldout=20 morphology_dim=8 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.345557
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.346464
+[inner] model=composition alpha=10 groups=2 primary_mae=0.355637
+[inner] model=composition alpha=100 groups=2 primary_mae=0.348923
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.425197
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.351462
+[inner] model=control alpha=10 groups=2 primary_mae=0.354662
+[inner] model=control alpha=100 groups=2 primary_mae=0.348666
+[inner] model=combined alpha=10 groups=2 primary_mae=0.455670
+[inner] model=combined alpha=100 groups=2 primary_mae=0.353406
+[select] radius=30 seed=7 penalties={'geometry': 100.0, 'composition': 100.0, 'morphology': 100.0, 'control': 100.0, 'combined': 100.0, 'permuted_morphology': 100.0, 'constant': None}
+[features] radius=30 train=40 heldout=20 morphology_dim=8 control_dim=4
+[predict] fold=2 seed=7 radius=30 model=constant output=(20, 6) primary_mae=0.289089
+[predict] fold=2 seed=7 radius=30 model=geometry output=(20, 6) primary_mae=0.320599
+[predict] fold=2 seed=7 radius=30 model=composition output=(20, 6) primary_mae=0.309545
+[predict] fold=2 seed=7 radius=30 model=morphology output=(20, 6) primary_mae=0.297257
+[predict] fold=2 seed=7 radius=30 model=control output=(20, 6) primary_mae=0.311109
+[predict] fold=2 seed=7 radius=30 model=combined output=(20, 6) primary_mae=0.289226
+[predict] fold=2 seed=7 radius=30 model=permuted_morphology output=(20, 6) primary_mae=0.330131
+[features] radius=64 train=20 heldout=20 morphology_dim=11 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.421559
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.427111
+[inner] model=composition alpha=10 groups=2 primary_mae=0.399898
+[inner] model=composition alpha=100 groups=2 primary_mae=0.415544
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.499890
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.434224
+[inner] model=control alpha=10 groups=2 primary_mae=0.400016
+[inner] model=control alpha=100 groups=2 primary_mae=0.414295
+[inner] model=combined alpha=10 groups=2 primary_mae=0.458185
+[inner] model=combined alpha=100 groups=2 primary_mae=0.420582
+[features] radius=64 train=20 heldout=20 morphology_dim=11 control_dim=4
+[inner] model=geometry alpha=10 groups=2 primary_mae=0.341223
+[inner] model=geometry alpha=100 groups=2 primary_mae=0.315642
+[inner] model=composition alpha=10 groups=2 primary_mae=0.322162
+[inner] model=composition alpha=100 groups=2 primary_mae=0.312431
+[inner] model=morphology alpha=10 groups=2 primary_mae=0.409381
+[inner] model=morphology alpha=100 groups=2 primary_mae=0.337004
+[inner] model=control alpha=10 groups=2 primary_mae=0.325283
+[inner] model=control alpha=100 groups=2 primary_mae=0.311737
+[inner] model=combined alpha=10 groups=2 primary_mae=0.391409
+[inner] model=combined alpha=100 groups=2 primary_mae=0.335367
+[select] radius=64 seed=7 penalties={'geometry': 100.0, 'composition': 10.0, 'morphology': 100.0, 'control': 10.0, 'combined': 100.0, 'permuted_morphology': 100.0, 'constant': None}
+[features] radius=64 train=40 heldout=20 morphology_dim=11 control_dim=4
+[predict] fold=2 seed=7 radius=64 model=constant output=(20, 6) primary_mae=0.337773
+[predict] fold=2 seed=7 radius=64 model=geometry output=(20, 6) primary_mae=0.335401
+[predict] fold=2 seed=7 radius=64 model=composition output=(20, 6) primary_mae=0.302994
+[predict] fold=2 seed=7 radius=64 model=morphology output=(20, 6) primary_mae=0.312676
+[predict] fold=2 seed=7 radius=64 model=control output=(20, 6) primary_mae=0.295265
+[predict] fold=2 seed=7 radius=64 model=combined output=(20, 6) primary_mae=0.295225
+[predict] fold=2 seed=7 radius=64 model=permuted_morphology output=(20, 6) primary_mae=0.351746
+[complete] metrics=756 summary=126 contrasts=432
+ok
+test_group_weights (test_final_pipeline.TestEvidence.test_group_weights) ... ok
+test_historical_paired (test_final_pipeline.TestEvidence.test_historical_paired) ... [legacy] cell n=21 anchor_r=0.137544 control_r=0.239182 paired_median=-0.111330 improved=3/21
+[legacy] 30um n=21 anchor_r=0.338447 control_r=0.153395 paired_median=0.157414 improved=21/21
+ok
+test_non_nested_rejected (test_final_pipeline.TestEvidence.test_non_nested_rejected) ... [cache] anchors=60 groups=6 slides=6 counts=(60, 3, 6) targets=(60, 3, 6) fixture=True
+[target] scale_depth_median=[115.0, 225.0, 340.0] nonzero_targets=[[60, 35, 60, 60, 60, 60], [60, 48, 60, 60, 60, 60], [60, 52, 60, 60, 60, 60]]
+ok
+test_panel (test_final_pipeline.TestEvidence.test_panel) ... [panel] wnt_camdr development5001 coverage=15/18
+[panel] wnt_camdr shared336 coverage=3/18
+[panel] wnt_core development5001 coverage=8/10
+[panel] wnt_core shared336 coverage=0/10
+[panel] adhesion_survival development5001 coverage=7/8
+[panel] adhesion_survival shared336 coverage=3/8
+[panel] pc_stress_survival development5001 coverage=5/6
+[panel] pc_stress_survival shared336 coverage=1/6
+[panel] t_exhaustion development5001 coverage=7/8
+[panel] t_exhaustion shared336 coverage=5/8
+[panel] cytotoxicity development5001 coverage=12/17
+[panel] cytotoxicity shared336 coverage=11/17
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.682s
+
+OK

@@ -1,0 +1,13 @@
+program,scale,composition_r,anchor_model_r
+adhesion_survival,cell,0.236,0.122
+adhesion_survival,30um,0.163,0.312
+cytotoxicity,cell,0.299,0.077
+cytotoxicity,30um,0.102,0.248
+pc_stress_survival,cell,0.183,0.099
+pc_stress_survival,30um,0.131,0.302
+t_exhaustion,cell,0.054,0.049
+t_exhaustion,30um,0.063,0.282
+wnt_camdr,cell,0.239,0.138
+wnt_camdr,30um,0.153,0.338
+wnt_core,cell,0.114,0.082
+wnt_core,30um,0.103,0.326

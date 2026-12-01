@@ -1,0 +1,28 @@
+# Molecular recoverability from bone marrow DAPI morphology in multiple myeloma
+
+## Final decision
+
+Freeze the retrospective development study. Do not select a preferred neural predictor or claim drug-resistance inference. The strongest result is the empirical separation of technical molecular repeatability, spatial ranking, absolute abundance recovery, quantitative regional differences and probabilistic prediction. There is no demonstrated quantitative superiority across these experiments. This does not establish an information-theoretic limit of DAPI or histology.
+
+## Study and evidence
+
+Ten provisionally identified NDMM specimen groups from the repeatedly used GSE299193 development cohort; 7,708 image-selected 128 µm regions, of which 7,680 have measured molecular targets. Four plasma-cell-associated marker targets (MZB1, IRF4, SLAMF7, TNFRSF17) use a frozen 336-gene denominator. Five grouped outer folds. These markers are not validated resistance signatures. The preceding marrowp Phase 10 technical split-half medians were 0.8001, 0.5985, 0.5476 and 0.5272 respectively (repository-reported, not rerun from raw data here). Technical repeatability is not a theoretical prediction ceiling.
+
+### MarrowFlow
+
+469,504 exported records, 467,160 measured; 880 specimen-metric groups. None of 80 model-versus-median comparisons had a descriptive bootstrap interval entirely above zero. Primary MZB1 128 µm MAE: constant 1.0040, MeanFlow 1.0118. A training-only patient-balanced empirical marginal distribution beat all four conditional generative variants for every endpoint and both scales (0/32 favorable mean CRPS contrasts). Average CRPS at 128/256 µm: empirical 0.9787/0.8280, MeanFlow 1.0749/0.9266. Nominal 90% interval coverage: empirical 91.79%/90.90%, MeanFlow 59.51%/46.58%. Neural CRPS is averaged from exported values; the finite neural draws are absent. Coarse 256 µm support includes partially occupied regions, not always full squares.
+
+### MarrowField
+
+184,992 prediction records, 184,320 measured, 240 specimen and 960 distance metric groups. Native versus reduced local texture centered-MAE differences below 0.1% in magnitude across endpoints. 4/20 nonconstant absolute MAE contrasts favorable in mean, none with a descriptive interval entirely above zero. 16/20 centered mean gains favorable, none with an interval entirely above zero. Zero of 80 model-endpoint-distance comparisons improved mean difference MAE over zero predicted difference. MZB1 native local concordance 55.68% at 128 µm and 58.04% at 1024 µm, with worse difference MAE than constant at both distances. TNFRSF17 native context centered MAE 1.0407 versus 1.1072 constant (6.00% reduction; 8/10 specimens improved; descriptive gain interval -0.0228 to 0.1468). Centering measured outcomes is evaluation-only. Oracle attenuation used held-out outcomes, not deployable. No composition-adjusted conclusion.
+
+## Final abstract draft
+
+**Background:** Spatial transcriptomics measures molecular organization in multiple myeloma marrow, but it remains unclear whether morphology provides quantitatively recoverable molecular information. **Methods:** We retrospectively assessed DAPI-derived morphology, spatial context, contrastive alignment, conditional Gaussian and flow-based models, and native-resolution texture regression on a common 128 µm image-selected support from ten NDMM specimen groups. We compared grouped out-of-fold absolute and centered errors, physical-distance-specific molecular differences, conditional distribution scores, and training-only baselines. **Results:** Although spatial ranking showed modest exploratory correspondence, no tested MarrowFlow comparison had a descriptive absolute-error gain interval entirely above zero relative to the constant baseline. All 32 generative comparisons had worse mean CRPS than the empirical training distribution. Native-resolution texture models produced no material local improvement over reduced-resolution texture; no model improved mean regional difference MAE over the zero-difference reference in 80 comparisons. Some secondary endpoints exhibited modest mean-centered gains, with intervals spanning zero. **Conclusion:** Spatial correspondence should not be equated with quantitative molecular recovery or calibrated uncertainty. The evaluated models did not establish a validated molecular or resistance predictor. Independent data, verified specimen identity and registration, and composition-aware evaluation are necessary for broader claims.
+
+## Claim boundaries and release
+
+- Exploratory grouped validation on repeatedly inspected specimens, not confirmation on new patients. Bootstrap intervals are conditional on fixed OOF predictions, not multiplicity-adjusted or confirmatory. No significance guarantee, equivalence claim, causal inference, or validated biological-time modeling.
+- DAPI is not routine H&E. No claim that all image representations are uninformative. No evidence of morphology beyond measured cell identity; no validated therapy-response claim.
+- The closeout verifies exported results, not original images, raw assays, training checkpoints or missing generative samples. The matched count checksum and registration status are reported by the original runs; independent raw-data verification remains outstanding.
+- Preserve negative results. Before public manuscript submission, review specimen linkage, registration provenance, data-use permissions and the targeted literature. Before any independent validation, lock an endpoint, contrast and margin with an adequately sized independent cohort. Those are future scientific requirements, not tasks needed to reproduce this release.

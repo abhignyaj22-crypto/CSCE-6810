@@ -1,0 +1,13 @@
+program,scale,composition_r,anchor_model_r,difference_of_medians
+adhesion_survival,cell,0.236,0.122,-0.11399999999999999
+adhesion_survival,30um,0.163,0.312,0.149
+cytotoxicity,cell,0.299,0.077,-0.22199999999999998
+cytotoxicity,30um,0.102,0.248,0.14600000000000002
+pc_stress_survival,cell,0.183,0.099,-0.08399999999999999
+pc_stress_survival,30um,0.131,0.302,0.17099999999999999
+t_exhaustion,cell,0.054,0.049,-0.0049999999999999975
+t_exhaustion,30um,0.063,0.282,0.21899999999999997
+wnt_camdr,cell,0.239,0.138,-0.10099999999999998
+wnt_camdr,30um,0.153,0.338,0.18500000000000003
+wnt_core,cell,0.114,0.082,-0.032
+wnt_core,30um,0.103,0.326,0.22300000000000003

@@ -1,0 +1,6 @@
+outer_folds: 5
+inner_folds: 4
+seeds: [7, 8, 9]
+components: 16
+alphas: [10.0, 100.0, 1000.0, 10000.0]
+bootstrap_repeats: 10000

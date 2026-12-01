@@ -1,0 +1,10 @@
+test_centering (test_field.FieldTests.test_centering) ... ok
+test_constant_ties (test_field.FieldTests.test_constant_ties) ... ok
+test_missing (test_field.FieldTests.test_missing) ... ok
+test_native_shape (test_field.FieldTests.test_native_shape) ... ok
+test_pairs_ignore_offset (test_field.FieldTests.test_pairs_ignore_offset) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.018s
+
+OK

@@ -1,0 +1,126 @@
+[integrity] verified=153 manifest=/mnt/data/marrowp_final/FINAL_SHA256SUMS
+[stage 1] biological registry and original proposal evidence
+[panel] wnt_camdr development5001 coverage=15/18
+[panel] wnt_camdr shared336 coverage=3/18
+[panel] wnt_core development5001 coverage=8/10
+[panel] wnt_core shared336 coverage=0/10
+[panel] adhesion_survival development5001 coverage=7/8
+[panel] adhesion_survival shared336 coverage=3/8
+[panel] pc_stress_survival development5001 coverage=5/6
+[panel] pc_stress_survival shared336 coverage=1/6
+[panel] t_exhaustion development5001 coverage=7/8
+[panel] t_exhaustion shared336 coverage=5/8
+[panel] cytotoxicity development5001 coverage=12/17
+[panel] cytotoxicity shared336 coverage=11/17
+[legacy] cell n=21 anchor_r=0.137544 control_r=0.239182 paired_median=-0.111330 improved=3/21
+[legacy] 30um n=21 anchor_r=0.338447 control_r=0.153395 paired_median=0.157414 improved=21/21
+[stage 2] frozen regional studies
+[reference] endpoint_reliability.csv rows=4 source=GitHub_frozen_summary
+[reference] transfer.csv rows=4 source=GitHub_frozen_summary
+[dispatch] cwd=/mnt/data/marrowp_final/studies/recoverability args=['main.py', 'verify']
+[execute] frozen: ['main.py', 'verify']
+[verify] frozen source and evidence checksums passed
+[dispatch] cwd=/mnt/data/marrowp_final/studies/recoverability args=['main.py', 'reproduce', '--out', PosixPath('/mnt/data/marrowp_final/verification/final/marker_audits')]
+[execute] frozen: ['main.py', 'reproduce', '--out', PosixPath('/mnt/data/marrowp_final/verification/final/marker_audits')]
+[verify] frozen source and evidence checksums passed
+[execute] marrowflow_result_audit: -m
+test_constant (test_empirical.EmpiricalTests.test_constant) ... ok
+test_exact_crps (test_empirical.EmpiricalTests.test_exact_crps) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.003s
+
+OK
+[execute] marrowflow_result_audit: audit.py
+[load] rows=469504, columns=14, patients=10, folds=5
+[integrity] common support, targets, unique keys and held-out assignments verified
+[metrics] 880 groups reproduced, max differences={'mae': 8.881784197001252e-16, 'centered_mae': 6.661338147750939e-16, 'rho': 9.71445146547012e-17, 'crps': 8.881784197001252e-16, 'coverage': 1.1102230246251565e-16, 'width': 1.3322676295501878e-15}
+[complete] {'archive_sha256': 'b7ad6a1032785f3c5de7b68ae295ee9594fd8187d2ca99a48221aae74f168cc3', 'records': 469504, 'measured': 467160, 'groups': 880, 'maximum_metric_differences': {'mae': 8.881784197001252e-16, 'centered_mae': 6.661338147750939e-16, 'rho': 9.71445146547012e-17, 'crps': 8.881784197001252e-16, 'coverage': 1.1102230246251565e-16, 'width': 1.3322676295501878e-15}, 'coarse_children': {'1': 315, '2': 441, '3': 417, '4': 1315}, 'median_contrasts': 80, 'positive_interval_over_median': 0, 'limits': 'CRPS for trained models is exported, not independently reconstructed without draws; no raw image or count verification; all comparisons exploratory.'}
+[compare] empirical_crps_contrasts.csv: rows=32, max_abs_error=0
+[compare] patient_diagnostics.csv: rows=960, max_abs_error=0
+[compare] repeatability.csv: rows=8, max_abs_error=0
+[compare] summary.csv: rows=96, max_abs_error=0
+[execute] marrowfield_review: -m
+test_clipped_slope (test_audit.DiagnosticTests.test_clipped_slope) ... ok
+test_known_slope (test_audit.DiagnosticTests.test_known_slope) ... ok
+test_ties (test_audit.DiagnosticTests.test_ties) ... ok
+test_weighted_median_against_grid (test_audit.DiagnosticTests.test_weighted_median_against_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.077s
+
+OK
+[execute] marrowfield_review: audit.py
+[input] records=184992 measured=184320 groups=10
+[matched] prior target rows=30832 max_abs_error=1.78e-15
+{
+  "records": 184992,
+  "measured": 184320,
+  "matched_prior_target_rows": 30832,
+  "prior_target_max_error": 1.7763568394002505e-15,
+  "specimen_groups": 240,
+  "pair_groups": 960,
+  "checks": {
+    "specimen_max_error": 4.440892098500626e-16,
+    "pair_max_error": 4.440892098500626e-16,
+    "summary_max_error": 4.440892098500626e-16,
+    "pair_summary_max_error": 4.440892098500626e-16
+  },
+  "scope": "Export verification only. Bootstrap intervals descriptive conditional on existing OOF predictions; oracle scaling uses test outcomes and is not deployable."
+}
+[compare] contrasts.csv: rows=240, max_abs_error=2.01e-16
+[compare] oracle_specimen.csv: rows=960, max_abs_error=7.27e-15
+[compare] oracle_summary.csv: rows=96, max_abs_error=6.66e-16
+[compare] pair_summary.csv: rows=96, max_abs_error=4.44e-16
+[compare] summary.csv: rows=24, max_abs_error=2.22e-16
+[complete] both export audits reproduced; no training performed
+[dispatch] cwd=/mnt/data/marrowp_final/studies/recoverability args=['main.py', 'ordinal', '--out', PosixPath('/mnt/data/marrowp_final/verification/final/ordinal')]
+[load] field rows=184,992 patients=10 folds=5 sha256=0ab51baa82f63ec029c5af9258eb813bf2fda2ee9bb69ccbd281d39f6982a158
+[pairs] field scale=128 IRF4 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 IRF4 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 IRF4 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 IRF4 distance=1024 patients=10 pairs=7,428
+[pairs] field scale=128 MZB1 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 MZB1 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 MZB1 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 MZB1 distance=1024 patients=10 pairs=7,428
+[pairs] field scale=128 SLAMF7 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 SLAMF7 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 SLAMF7 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 SLAMF7 distance=1024 patients=10 pairs=7,428
+[pairs] field scale=128 TNFRSF17 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 TNFRSF17 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 TNFRSF17 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 TNFRSF17 distance=1024 patients=10 pairs=7,428
+[load] flow rows=469,504 patients=10 folds=5 sha256=b7ad6a1032785f3c5de7b68ae295ee9594fd8187d2ca99a48221aae74f168cc3
+[match] 128 um cross-family target records=30,832
+[pairs] flow scale=128 IRF4 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 IRF4 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 IRF4 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 IRF4 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=128 MZB1 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 MZB1 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 MZB1 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 MZB1 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=128 SLAMF7 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 SLAMF7 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 SLAMF7 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 SLAMF7 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=128 TNFRSF17 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 TNFRSF17 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 TNFRSF17 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 TNFRSF17 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=256 IRF4 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 IRF4 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 IRF4 distance=1024 patients=10 pairs=2,854
+[pairs] flow scale=256 MZB1 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 MZB1 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 MZB1 distance=1024 patients=10 pairs=2,854
+[pairs] flow scale=256 SLAMF7 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 SLAMF7 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 SLAMF7 distance=1024 patients=10 pairs=2,854
+[pairs] flow scale=256 TNFRSF17 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 TNFRSF17 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 TNFRSF17 distance=1024 patients=10 pairs=2,854
+[complete] patient_metrics=9,960 summary=996
+[stage 3] report legacy=2 panel=12 ordinal=996 claims=5

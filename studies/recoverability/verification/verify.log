@@ -1,0 +1,2 @@
+[execute] frozen: ['main.py', 'verify']
+[verify] frozen source and evidence checksums passed

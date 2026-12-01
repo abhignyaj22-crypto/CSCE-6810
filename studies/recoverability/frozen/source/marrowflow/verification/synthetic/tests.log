@@ -1,0 +1,21 @@
+test_all_variants_backward_and_inference (test_core.CoreTests.test_all_variants_backward_and_inference) ... /opt/pyvenv/lib/python3.13/site-packages/torch/jit/_script.py:1480: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ok
+test_coarse_incomplete (test_core.CoreTests.test_coarse_incomplete) ... ok
+test_graph_constant_and_mass (test_core.CoreTests.test_graph_constant_and_mass) ... ok
+test_meanflow_jvp (test_core.CoreTests.test_meanflow_jvp) ... ok
+test_permutation_equivariance (test_core.CoreTests.test_permutation_equivariance) ... ok
+test_probabilities_and_missing (test_core.CoreTests.test_probabilities_and_missing) ... ok
+test_fixture_and_frozen_gate (test_data.DataTests.test_fixture_and_frozen_gate) ... [input] S image bytes=8320 sha256=03bfcf58e03dddc62f50e902c1dc1e6519df5123f8a9930b2aacef3c8645df3b
+[input] S matrix bytes=11224 sha256=fb10ddca4e950c7bd976d892a6ea6b6c2f69fb8347f50679234ee41e7e4942b8
+[input] S cells bytes=62 sha256=bef4bf86c1a0cd26225e71f03289afbeff2ea3140ffd0c600da2b88c5561c695
+[tiles] image=(32, 32), full=4, eligible=4, norm=(0.009848,0.9953)
+[pool] raw=(3, 3), nnz=9, assigned_cells=3/3, depth=73
+[slide] S: grid=(4, 2), patches=(4, 4, 1, 8, 8), counts=(4, 3), measured=2, transcripts=73
+[frozen] matched 8 endpoint rows; reference_sha256=2ac7ed7c33411d93eb294327ed46c79eea68736338511fec449c57c1fec6deeb
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.775s
+
+OK

@@ -1,0 +1,87 @@
+[
+  {
+    "fold": 0,
+    "train": [
+      "YIP_MM_Rep1",
+      "YIP_MM_Rep10",
+      "YIP_MM_Rep2",
+      "YIP_MM_Rep3",
+      "YIP_MM_Rep5",
+      "YIP_MM_Rep6",
+      "YIP_MM_Rep7",
+      "YIP_MM_Rep8"
+    ],
+    "test": [
+      "YIP_MM_Rep4",
+      "YIP_MM_Rep9"
+    ]
+  },
+  {
+    "fold": 1,
+    "train": [
+      "YIP_MM_Rep1",
+      "YIP_MM_Rep10",
+      "YIP_MM_Rep2",
+      "YIP_MM_Rep4",
+      "YIP_MM_Rep5",
+      "YIP_MM_Rep6",
+      "YIP_MM_Rep7",
+      "YIP_MM_Rep9"
+    ],
+    "test": [
+      "YIP_MM_Rep3",
+      "YIP_MM_Rep8"
+    ]
+  },
+  {
+    "fold": 2,
+    "train": [
+      "YIP_MM_Rep1",
+      "YIP_MM_Rep10",
+      "YIP_MM_Rep3",
+      "YIP_MM_Rep4",
+      "YIP_MM_Rep5",
+      "YIP_MM_Rep6",
+      "YIP_MM_Rep8",
+      "YIP_MM_Rep9"
+    ],
+    "test": [
+      "YIP_MM_Rep2",
+      "YIP_MM_Rep7"
+    ]
+  },
+  {
+    "fold": 3,
+    "train": [
+      "YIP_MM_Rep1",
+      "YIP_MM_Rep2",
+      "YIP_MM_Rep3",
+      "YIP_MM_Rep4",
+      "YIP_MM_Rep5",
+      "YIP_MM_Rep7",
+      "YIP_MM_Rep8",
+      "YIP_MM_Rep9"
+    ],
+    "test": [
+      "YIP_MM_Rep10",
+      "YIP_MM_Rep6"
+    ]
+  },
+  {
+    "fold": 4,
+    "train": [
+      "YIP_MM_Rep10",
+      "YIP_MM_Rep2",
+      "YIP_MM_Rep3",
+      "YIP_MM_Rep4",
+      "YIP_MM_Rep6",
+      "YIP_MM_Rep7",
+      "YIP_MM_Rep8",
+      "YIP_MM_Rep9"
+    ],
+    "test": [
+      "YIP_MM_Rep1",
+      "YIP_MM_Rep5"
+    ]
+  }
+]

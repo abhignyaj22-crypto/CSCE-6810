@@ -1,0 +1,18 @@
+{
+  "empirical": {
+    "mean": 0.0046222041915375545,
+    "patients_improved": 8,
+    "descriptive_bootstrap_95": [
+      0.0011991722223157696,
+      0.007921972361678327
+    ]
+  },
+  "geometry": {
+    "mean": 0.006631138146319238,
+    "patients_improved": 10,
+    "descriptive_bootstrap_95": [
+      0.004274211052326994,
+      0.00870255338557531
+    ]
+  }
+}

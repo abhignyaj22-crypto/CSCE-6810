@@ -1,0 +1,13 @@
+seed: 7
+synthetic: false
+alphas: [1, 10, 100, 1000]
+views: [geometry, reduced_local, native_local, reduced_context, native_context]
+distance_tiles: [1, 2, 4, 8]
+data:
+  endpoints: [MZB1, IRF4, SLAMF7, TNFRSF17]
+  scale_um: 128
+  patch_size: 32
+  panel: resources/shared336.json
+  signal_threshold: 0.15
+  min_signal_fraction: 0.05
+  texture_scales_um: [1, 2, 4, 8]

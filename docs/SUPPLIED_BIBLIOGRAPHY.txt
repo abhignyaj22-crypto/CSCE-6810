@@ -1,0 +1,282 @@
+
+
+
+* An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale, ICLR, 2021
+* Vision Transformer with Deformable Attention, CVPR, 2022.
+* Visual Prompt Tuning, ECCV, 2022
+* MaPLe: Multi-modal Prompt Learning, CVPR, 2023
+* Parameter-Efficient Transfer Learning for NLP, ICML, 2019
+* LoRA: Low-Rank Adaptation of Large Language Models, ICLR, 2022
+* Learning Transferable Visual Models From Natural Language Supervision, ICML, 2021
+* BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models, ICML, 2023
+* Visual Classification via Description from Large Language Models, ICLR, 2023
+* Evolving Interpretable Visual Classifiers with Large Language Models, ECCV, 2024
+* TubeDETR: Spatio-Temporal Video Grounding with Transformers, CVPR, 2022
+* Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection, ECCV, 2024
+* Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction, NeurIPS, 2024
+* Mean Flows for One-step Generative Modeling, NeurIPS, 2025
+* Segment Anything, ICCV, 2023
+* SAM 2: Segment Anything in Images and Videos, ICLR, 2025
+* Raft: Recurrent all-pairs field transforms for optical flow, ECCV, 2020
+* MemFlow: Optical Flow Estimation and Prediction with Memory, CVPR, 2024
+* Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data, CVPR, 2024
+* Depth Anything V2, NeurIPS, 2024
+* Joint feature learning and relation modeling for tracking: A one-stream framework, ECCV, 2022
+* A Distractor-Aware Memory for Visual Object Tracking with SAM2, CVPR, 2025
+* Trackformer: Multi-object tracking with transformers, CVPR, 2022
+* MeMOTR: Long-Term Memory-Augmented Transformer for Multi-Object Tracking, ICCV, 2023
+* OVTrack: Open-Vocabulary Multiple Object Tracking, CVPR, 2023
+* Matching Anything by Segmenting Anything, CVPR, 2024
+* Chain-of-thought prompting elicits reasoning in large language models, NeurIPS, 2022
+* Visual Instruction Tuning, NeurIPS, 2023
+* Mamba: Linear-Time Sequence Modeling with Selective State Spaces, COLM, 2024
+* Transformers are SSMs: Generalized models and efficient algorithms through structured state space duality, ICML, 2024
+* Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model, CVPR, 2024
+* VideoMamba: State Space Model for Efficient Video Understanding, ECCV, 2024
+* High-Resolution Image Synthesis With Latent Diffusion Models, CVPR, 2022
+* Scalable Diffusion Models with Transformers, ICCV, 2023
+* V*: Guided Visual Search as a Core Mechanism in Multimodal LLMs, CVPR, 2024
+* Re-thinking Temporal Search for Long-Form Video Understanding, CVPR, 2025
+  Martin Abadi, Andy Chu, Ian Goodfellow, H Brendan McMahan, Ilya Mironov, Kunal Talwar,
+and Li Zhang. Deep learning with differential privacy. In Proceedings of the 2016 ACM SIGSAC
+conference on computer and communications security, pages 308–318, 2016.
+[2] Mykhaylo Andriluka, Leonid Pishchulin, Peter Gehler, and Bernt Schiele. 2d human pose estimation:
+New benchmark and state of the art analysis. In Proceedings of the IEEE Conference on computer
+Vision and Pattern Recognition, pages 3686–3693, 2014.
+[3] Minkyung Baek, Frank DiMaio, Ivan Anishchenko, Justas Dauparas, Sergey Ovchinnikov, Gyu Rie
+Lee, Jue Wang, Qian Cong, Lisa N Kinch, R Dustin Schaeffer, et al. Accurate prediction of protein
+structures and interactions using a three-track neural network. Science, 373(6557):871–876, 2021.
+[4] Eugene Bagdasaryan, Andreas Veit, Yiqing Hua, Deborah Estrin, and Vitaly Shmatikov. How to
+backdoor federated learning. In International conference on artificial intelligence and statistics,
+pages 2938–2948. PMLR, 2020.
+[5] Eugene Bagdasaryan, Tsung-Yin Hsieh, Ben Nassi, and Vitaly Shmatikov. Abusing images and
+sounds for indirect instruction injection in multi-modal llms. arXiv preprint arXiv:2307.10490,
+2023.
+[6] Dzmitry Bahdanau et al. Neural machine translation by jointly learning to align and translate. In
+ICLR, 2015.
+[7] Iz Beltagy, Matthew E Peters, and Arman Cohan. Longformer: The long-document transformer.
+arXiv preprint arXiv:2004.05150, 2020.
+[8] Andrew Brock, Jeff Donahue, and Karen Simonyan. Large scale gan training for high fidelity natural
+image synthesis. arXiv preprint arXiv:1809.11096, 2018.
+[9] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal,
+Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are
+few-shot learners. Advances in neural information processing systems, 33:1877–1901, 2020.
+[10] Xiaoyu Cao, Jinyuan Jia, Zaixi Zhang, and Neil Zhenqiang Gong. Fedrecover: Recovering from
+poisoning attacks in federated learning using historical information. In 2023 IEEE Symposium on
+Security and Privacy (SP), pages 1366–1383. IEEE, 2023.
+[11] Zhe Cao et al. Realtime multi-person 2d pose estimation using part affinity fields. In CVPR, 2017.
+[12] Nicholas Carlini, Florian Tramer, Eric Wallace, Matthew Jagielski, Ariel Herbert-Voss, Katherine
+Lee, Adam Roberts, Tom Brown, Dawn Song, Ulfar Erlingsson, et al. Extracting training data
+from large language models. In 30th USENIX security symposium (USENIX Security 21), pages
+2633–2650, 2021.
+[13] Liang-Chieh Chen et al. Rethinking atrous convolution for semantic image segmentation. 2017.
+[14] Xinlei Chen, Haoqi Fan, Ross Girshick, and Kaiming He. Improved baselines with momentum
+contrastive learning. arXiv preprint arXiv:2003.04297, 2020.
+[15] Xinlei Chen, Saining Xie, and Kaiming He. An empirical study of training self-supervised vi-
+sion transformers. In Proceedings of the IEEE/CVF International Conference on Computer Vision
+(ICCV), pages 9640–9649, October 2021.
+3[16] Zihang Dai, Zhilin Yang, Yiming Yang, Jaime Carbonell, Quoc V Le, and Ruslan Salakhutdi-
+nov. Transformer-xl: Attentive language models beyond a fixed-length context. arXiv preprint
+arXiv:1901.02860, 2019.
+[17] Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. Bert: Pre-training of deep
+bidirectional transformers for language understanding. In Proceedings of the 2019 conference of the
+North American chapter of the association for computational linguistics: human language technolo-
+gies, volume 1 (long and short papers), pages 4171–4186, 2019.
+[18] Alexey Dosovitskiy et al. An image is worth 16x16 words: Transformers for image recognition at
+scale. In ICLR, 2021.
+[19] Nan Du, Yanping Huang, Andrew M Dai, Simon Tong, Dmitry Lepikhin, Yuanzhong Xu, Maxim
+Krikun, Yanqi Zhou, Adams Wei Yu, Orhan Firat, et al. Glam: Efficient scaling of language models
+with mixture-of-experts. In International conference on machine learning, pages 5547–5569. PMLR,
+2022.
+[20] Albert Gu and Tri Dao. Mamba: Linear-time sequence modeling with selective state spaces. arXiv
+preprint arXiv:2312.00752, 2023.
+[21] Tianyu Gu et al. Badnets: Identifying vulnerabilities in the machine learning model supply chain.
+2017.
+[22] Xingshuo Han, Yutong Wu, Qingjie Zhang, Yuan Zhou, Yuan Xu, Han Qiu, Guowen Xu, and
+Tianwei Zhang. Backdooring multimodal learning. In 2024 IEEE Symposium on Security and
+Privacy (SP), pages 3385–3403. IEEE, 2024.
+[23] Kaiming He et al. Deep residual learning for image recognition. In CVPR, 2016.
+[24] Kaiming He et al. Momentum contrast for unsupervised visual representation learning. In CVPR,
+2020.
+[25] Jonathan Ho et al. Denoising diffusion probabilistic models. In NeurIPS, 2020.
+[26] Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza
+Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, et al. Training
+compute-optimal large language models. arXiv preprint arXiv:2203.15556, 2022.
+[27] Andrew G Howard, Menglong Zhu, Bo Chen, Dmitry Kalenichenko, Weijun Wang, Tobias Weyand,
+Marco Andreetto, and Hartwig Adam. Mobilenets: Efficient convolutional neural networks for
+mobile vision applications. arXiv preprint arXiv:1704.04861, 2017.
+[28] Gao Huang et al. Densely connected convolutional networks. In CVPR, 2017.
+[29] Hai Huang, Jiaming Mu, Neil Zhenqiang Gong, Qi Li, Bin Liu, and Mingwei Xu. Data poisoning
+attacks to deep learning based recommender systems. arXiv preprint arXiv:2101.02644, 2021.
+[30] Evan Hubinger, Carson Denison, Jesse Mu, Mike Lambert, Meg Tong, Monte MacDiarmid, Tamera
+Lanham, Daniel M Ziegler, Tim Maxwell, Newton Cheng, et al. Sleeper agents: Training deceptive
+llms that persist through safety training. arXiv preprint arXiv:2401.05566, 2024.
+[31] Sergey Ioffe and Christian Szegedy. Batch normalization: Accelerating deep network training by
+reducing internal covariate shift. In ICML, 2015.
+[32] Chao Jia, Yinfei Yang, Ye Xia, Yi-Ting Chen, Zarana Parekh, Hieu Pham, Quoc Le, Yun-Hsuan
+Sung, Zhen Li, and Tom Duerig. Scaling up visual and vision-language representation learning with
+noisy text supervision. In International conference on machine learning, pages 4904–4916. PMLR,
+2021.
+[33] John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger,
+ˇ
+Kathryn Tunyasuvunakool, Russ Bates, Augustin
+Z´ıdek, Anna Potapenko, et al. Highly accurate
+protein structure prediction with alphafold. nature, 596(7873):583–589, 2021.
+4[34] Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B Brown, Benjamin Chess, Rewon Child,
+Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei. Scaling laws for neural language models.
+arXiv preprint arXiv:2001.08361, 2020.
+[35] Tero Karras, Samuli Laine, and Timo Aila. A style-based generator architecture for generative
+adversarial networks. In Proceedings of the IEEE/CVF conference on computer vision and pattern
+recognition, pages 4401–4410, 2019.
+[36] Tero Karras, Samuli Laine, Miika Aittala, Janne Hellsten, Jaakko Lehtinen, and Timo Aila. Ana-
+lyzing and improving the image quality of stylegan. In Proceedings of the IEEE/CVF conference on
+computer vision and pattern recognition, pages 8110–8119, 2020.
+[37] Tero Karras, Miika Aittala, Samuli Laine, Erik H¨ark¨onen, Janne Hellsten, Jaakko Lehtinen, and
+Timo Aila. Alias-free generative adversarial networks. In M. Ranzato, A. Beygelzimer, Y. Dauphin,
+P.S. Liang, and J. Wortman Vaughan, editors, Advances in Neural Information Processing Systems,
+volume 34, pages 852–863. Curran Associates, Inc., 2021. URL https://proceedings.neurips.
+cc/paper_files/paper/2021/file/076ccd93ad68be51f23707988e934906-Paper.pdf.
+[38] Diederik P Kingma and Jimmy Ba. Adam: A method for stochastic optimization. ICLR, 2015.
+[39] TN Kipf. arXiv:1609.02907, 2016.
+Semi-supervised classification with graph convolutional networks. arXiv preprint
+[40] Zhenzhong Lan, Mingda Chen, Sebastian Goodman, Kevin Gimpel, Piyush Sharma, and Radu
+Soricut. Albert: A lite bert for self-supervised learning of language representations. arXiv preprint
+arXiv:1909.11942, 2019.
+[41] Christian Ledig, Lucas Theis, Ferenc Husz´ar, Jose Caballero, Andrew Cunningham, Alejandro
+Acosta, Andrew Aitken, Alykhan Tejani, Johannes Totz, Zehan Wang, et al. Photo-realistic single
+image super-resolution using a generative adversarial network. In Proceedings of the IEEE conference
+on computer vision and pattern recognition, pages 4681–4690, 2017.
+[42] Yi Liu, Gelei Deng, Yuekang Li, Kailong Wang, Zihao Wang, Xiaofeng Wang, Tianwei Zhang,
+Yepang Liu, Haoyu Wang, Yan Zheng, et al. Prompt injection attack against llm-integrated appli-
+cations. arXiv preprint arXiv:2306.05499, 2023.
+[43] Yupei Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia, and Neil Zhenqiang Gong. Formalizing and bench-
+marking prompt injection attacks and defenses. In 33rd USENIX Security Symposium (USENIX
+Security 24), pages 1831–1847, 2024.
+[44] Ze Liu, Yutong Lin, Yue Cao, Han Hu, Yixuan Wei, Zheng Zhang, Stephen Lin, and Baining Guo.
+Swin transformer: Hierarchical vision transformer using shifted windows. In Proceedings of the
+IEEE/CVF international conference on computer vision, pages 10012–10022, 2021.
+[45] Zhuang Liu, Hanzi Mao, Chao-Yuan Wu, Christoph Feichtenhofer, Trevor Darrell, and Saining Xie.
+A convnet for the 2020s. In Proceedings of the IEEE/CVF conference on computer vision and pattern
+recognition, pages 11976–11986, 2022.
+[46] Zihao Liu, Tianhao Wang, Mengdi Huai, and Chenglin Miao. Backdoor attacks via machine unlearn-
+ing. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 38, pages 14115–14123,
+2024.
+[47] Ilya Loshchilov and Frank Hutter. Decoupled weight decay regularization. In ICLR, 2019.
+[48] Liangchen Luo, Yuanhao Xiong, Yan Liu, and Xu Sun. Adaptive gradient methods with dynamic
+bound of learning rate. arXiv preprint arXiv:1902.09843, 2019.
+[49] Aleksander Madry, Aleksandar Makelov, Ludwig Schmidt, Dimitris Tsipras, and Adrian Vladu.
+Towards deep learning models resistant to adversarial attacks. arXiv preprint arXiv:1706.06083,
+2017.
+[50] Xudong Mao, Qing Li, Haoran Xie, Raymond YK Lau, Zhen Wang, and Stephen Paul Smolley.
+Least squares generative adversarial networks. In Proceedings of the IEEE international conference
+on computer vision, pages 2794–2802, 2017.
+5[51] Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, and Blaise Aguera y Arcas.
+Communication-efficient learning of deep networks from decentralized data. In Artificial intelligence
+and statistics, pages 1273–1282. PMLR, 2017.
+[52] Dongyu Meng and Hao Chen. Magnet: a two-pronged defense against adversarial examples. In
+Proceedings of the 2017 ACM SIGSAC conference on computer and communications security, pages
+135–147, 2017.
+[53] Eric Mitchell, Yoonho Lee, Alexander Khazatsky, Christopher D Manning, and Chelsea Finn. De-
+tectgpt: Zero-shot machine-generated text detection using probability curvature. In International
+conference on machine learning, pages 24950–24962. PMLR, 2023.
+[54] Alexander Quinn Nichol and Prafulla Dhariwal. Improved denoising diffusion probabilistic models.
+In International conference on machine learning, pages 8162–8171. PMLR, 2021.
+[55] Bo Peng, Eric Alcaide, Quentin Anthony, Alon Albalak, Samuel Arcadinho, Stella Biderman, Huanqi
+Cao, Xin Cheng, Michael Chung, Matteo Grella, et al. Rwkv: Reinventing rnns for the transformer
+era. arXiv preprint arXiv:2305.13048, 2023.
+[56] Vadim Popov, Ivan Vovk, Vladimir Gogoryan, Tasnima Sadekova, and Mikhail Kudinov. Grad-tts:
+A diffusion probabilistic model for text-to-speech. In International conference on machine learning,
+pages 8599–8608. PMLR, 2021.
+[57] Charles R Qi, Hao Su, Kaichun Mo, and Leonidas J Guibas. Pointnet: Deep learning on point sets
+for 3d classification and segmentation. In Proceedings of the IEEE conference on computer vision
+and pattern recognition, pages 652–660, 2017.
+[58] Charles Ruizhongtai Qi, Li Yi, Hao Su, and Leonidas J Guibas. Pointnet++: Deep hierarchical
+feature learning on point sets in a metric space. Advances in neural information processing systems,
+30, 2017.
+[59] Alec Radford, Luke Metz, and Soumith Chintala. Unsupervised representation learning with deep
+convolutional generative adversarial networks. arXiv preprint arXiv:1511.06434, 2015.
+[60] Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal,
+Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, et al. Learning transferable visual
+models from natural language supervision. In International conference on machine learning, pages
+8748–8763. PmLR, 2021.
+[61] Rafael Rafailov, Archit Sharma, Eric Mitchell, Christopher D Manning, Stefano Ermon, and Chelsea
+Finn. Direct preference optimization: Your language model is secretly a reward model. Advances
+in neural information processing systems, 36:53728–53741, 2023.
+[62] Robin Rombach et al. High-resolution image synthesis with latent diffusion models. In CVPR, 2022.
+[63] Olaf Ronneberger et al. U-net: Convolutional networks for biomedical image segmentation. In
+MICCAI, 2015.
+[64] Chitwan Saharia, William Chan, Saurabh Saxena, Lala Li, Jay Whang, Emily L Denton, Kamyar
+Ghasemipour, Raphael Gontijo Lopes, Burcu Karagol Ayan, Tim Salimans, et al. Photorealistic
+text-to-image diffusion models with deep language understanding. Advances in neural information
+processing systems, 35:36479–36494, 2022.
+[65] Tim Salimans and Jonathan Ho. Progressive distillation for fast sampling of diffusion models. arXiv
+preprint arXiv:2202.00512, 2022.
+[66] Victor Sanh, Lysandre Debut, Julien Chaumond, and Thomas Wolf. Distilbert, a distilled version
+of bert: smaller, faster, cheaper and lighter. arXiv preprint arXiv:1910.01108, 2019.
+[67] Ali Shafahi, W Ronny Huang, Mahyar Najibi, Octavian Suciu, Christoph Studer, Tudor Dumi-
+tras, and Tom Goldstein. Poison frogs! targeted clean-label poisoning attacks on neural networks.
+Advances in neural information processing systems, 31, 2018.
+6[68] Shawn Shan, Wenxin Ding, Josephine Passananti, Stanley Wu, Haitao Zheng, and Ben Y Zhao.
+Nightshade: Prompt-specific poisoning attacks on text-to-image generative models. In 2024 IEEE
+Symposium on Security and Privacy (SP), pages 807–825. IEEE, 2024.
+[69] Karen Simonyan and Andrew Zisserman. Very deep convolutional networks for large-scale image
+recognition. arXiv preprint arXiv:1409.1556, 2014.
+[70] Jiaming Song, Chenlin Meng, and Stefano Ermon. Denoising diffusion implicit models. arXiv
+preprint arXiv:2010.02502, 2020.
+[71] Junshuai Song, Zhao Li, Zehong Hu, Yucheng Wu, Zhenpeng Li, Jian Li, and Jun Gao. Poisonrec:
+an adaptive data poisoning framework for attacking black-box recommender systems. In 2020 IEEE
+36th international conference on data engineering (ICDE), pages 157–168. IEEE, 2020.
+[72] Yang Song, Jascha Sohl-Dickstein, Diederik P Kingma, Abhishek Kumar, Stefano Ermon, and Ben
+Poole. Score-based generative modeling through stochastic differential equations. arXiv preprint
+arXiv:2011.13456, 2020.
+[73] Nitish Srivastava et al. Dropout: A simple way to prevent neural networks from overfitting. 2014.
+[74] Christian Szegedy, Sergey Ioffe, Vincent Vanhoucke, and Alexander Alemi. Inception-v4, inception-
+resnet and the impact of residual connections on learning. In Proceedings of the AAAI conference
+on artificial intelligence, volume 31, 2017.
+[75] Mingxing Tan and Quoc Le. Efficientnet: Rethinking model scaling for convolutional neural net-
+works. In International conference on machine learning, pages 6105–6114. PMLR, 2019.
+[76] Alexander Toshev and Christian Szegedy. Deeppose: Human pose estimation via deep neural net-
+works. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages
+1653–1660, 2014.
+[77] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timoth´ee
+Lacroix, Baptiste Rozi`ere, Naman Goyal, Eric Hambro, Faisal Azhar, et al. Llama: Open and
+efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023.
+[78] Stacey Truex, Nathalie Baracaldo, Ali Anwar, Thomas Steinke, Heiko Ludwig, Rui Zhang, and
+Yi Zhou. A hybrid approach to privacy-preserving federated learning. In Proceedings of the 12th
+ACM workshop on artificial intelligence and security, pages 1–11, 2019.
+[79] Sergey Tulyakov, Ming-Yu Liu, Xiaodong Yang, and Jan Kautz. Mocogan: Decomposing motion
+and content for video generation. In Proceedings of the IEEE conference on computer vision and
+pattern recognition, pages 1526–1535, 2018.
+[80] Aaron Van Den Oord, Sander Dieleman, Heiga Zen, Karen Simonyan, Oriol Vinyals, Alex Graves,
+Nal Kalchbrenner, Andrew Senior, Koray Kavukcuoglu, et al. Wavenet: A generative model for raw
+audio. arXiv preprint arXiv:1609.03499, 12:1, 2016.
+[81] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Lukasz
+Kaiser, and Illia Polosukhin. Attention is all you need. Advances in neural information processing
+systems, 30, 2017.
+[82] Petar Veliˇckovi´c, Guillem Cucurull, Arantxa Casanova, Adriana Romero, Pietro Lio, and Yoshua
+Bengio. Graph attention networks. arXiv preprint arXiv:1710.10903, 2017.
+[83] Bolun Wang, Yuanshun Yao, Shawn Shan, Huiying Li, Bimal Viswanath, Haitao Zheng, and Ben Y
+Zhao. Neural cleanse: Identifying and mitigating backdoor attacks in neural networks. In 2019
+IEEE symposium on security and privacy (SP), pages 707–723. IEEE, 2019.
+[84] Ting-Chun Wang, Ming-Yu Liu, Jun-Yan Zhu, Andrew Tao, Jan Kautz, and Bryan Catanzaro.
+High-resolution image synthesis and semantic manipulation with conditional gans. In Proceedings
+of the IEEE conference on computer vision and pattern recognition, pages 8798–8807, 2018.
+[85] Weilin Xu, David Evans, and Yanjun Qi. Feature squeezing: Detecting adversarial examples in deep
+neural networks. arXiv preprint arXiv:1704.01155, 2017.
+7[86] Wilson Yan, Yunzhi Zhang, Pieter Abbeel, and Aravind Srinivas. Videogpt: Video generation using
+vq-vae and transformers. arXiv preprint arXiv:2104.10157, 2021.
+[87] Yuchen Yang, Bo Hui, Haolin Yuan, Neil Gong, and Yinzhi Cao. {PrivateFL}: Accurate, differen-
+tially private federated learning via personalized data transformation. In 32nd USENIX Security
+Symposium (USENIX Security 23), pages 1595–1612, 2023.
+[88] Manzil Zaheer, Guru Guruganesh, Kumar Avinava Dubey, Joshua Ainslie, Chris Alberti, Santiago
+Ontanon, Philip Pham, Anirudh Ravula, Qifan Wang, Li Yang, et al. Big bird: Transformers for
+longer sequences. Advances in neural information processing systems, 33:17283–17297, 2020.
+[89] Yihe Zhang, Xu Yuan, Jin Li, Jiadong Lou, Li Chen, and Nian-Feng Tzeng. Reverse attack: Black-
+box attacks on collaborative recommendation. In Proceedings of the 2021 ACM SIGSAC Conference
+on Computer and Communications Security, pages 51–68, 2021.
+[90] Shihao Zhao, Xingjun Ma, Xiang Zheng, James Bailey, Jingjing Chen, and Yu-Gang Jiang. Clean-
+label backdoor attacks on video recognition models. In Proceedings of the IEEE/CVF conference
+on computer vision and pattern recognition, pages 14443–14452, 2020.
+[91] Daniel M Ziegler, Nisan Stiennon, Jeffrey Wu, Tom B Brown, Alec Radford, Dario Amodei, Paul
+Christiano, and Geoffrey Irving. Fine-tuning language models from human preferences. arXiv
+preprint arXiv:1909.08593, 2019

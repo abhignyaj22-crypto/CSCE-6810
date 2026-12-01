@@ -1,0 +1,73 @@
+{
+  "config": {
+    "seed": 7,
+    "synthetic": true,
+    "device": "cpu",
+    "threads": 2,
+    "folds": 3,
+    "width": 32,
+    "epochs": 3,
+    "lr": 0.003,
+    "weight_decay": 0.001,
+    "ridge_alpha": 10,
+    "log_every": 1,
+    "samples": 12,
+    "bootstrap": 1000,
+    "data": {
+      "endpoints": [
+        "MZB1",
+        "IRF4",
+        "SLAMF7",
+        "TNFRSF17"
+      ],
+      "scale_um": 128,
+      "patch_size": 16,
+      "synthetic_grid": 6,
+      "synthetic_patients": 6
+    },
+    "variants": {
+      "geometry": {
+        "view": "geometry"
+      },
+      "local": {
+        "view": "local"
+      },
+      "joint": {
+        "view": "joint"
+      },
+      "shifted": {
+        "view": "shifted"
+      },
+      "joint_align": {
+        "view": "joint",
+        "alignment": 0.05
+      },
+      "joint_flow": {
+        "view": "joint",
+        "alignment": 0.05,
+        "flow": 0.1
+      },
+      "joint_gaussian": {
+        "view": "joint",
+        "alignment": 0.05,
+        "gaussian": 0.1
+      },
+      "joint_cfm": {
+        "view": "joint",
+        "alignment": 0.05,
+        "flow": 0.1,
+        "instantaneous": true
+      },
+      "joint_flow_noalign": {
+        "view": "joint",
+        "flow": 0.1
+      }
+    }
+  },
+  "config_sha256": "0c0320b15af2e3ea7af2eef46d64a520c5578dd3b1808be0a05dbba49c69366e",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "manifest_sha256": null,
+  "panel_sha256": null,
+  "status": "completed"
+}

@@ -1,0 +1,10 @@
+test_baseline (test_ordinal.TestOrdinal.test_baseline) ... ok
+test_exact_crps (test_ordinal.TestOrdinal.test_exact_crps) ... ok
+test_pair_support (test_ordinal.TestOrdinal.test_pair_support) ... ok
+test_patient_balance (test_ordinal.TestOrdinal.test_patient_balance) ... ok
+test_tilt (test_ordinal.TestOrdinal.test_tilt) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.011s
+
+OK

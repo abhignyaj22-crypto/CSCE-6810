@@ -1,0 +1,66 @@
+{
+  "inputs": {
+    "field": "0ab51baa82f63ec029c5af9258eb813bf2fda2ee9bb69ccbd281d39f6982a158",
+    "flow": "b7ad6a1032785f3c5de7b68ae295ee9594fd8187d2ca99a48221aae74f168cc3"
+  },
+  "config": {
+    "strengths": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "primary_strength": 0.2,
+    "distances_um": [
+      128,
+      256,
+      512,
+      1024
+    ],
+    "sources": {
+      "field": {
+        "archive": "frozen/evidence/inputs/logs_results_marrowfield.zip",
+        "sha256": "0ab51baa82f63ec029c5af9258eb813bf2fda2ee9bb69ccbd281d39f6982a158",
+        "scales": {
+          "128": [
+            "geometry",
+            "reduced_local",
+            "native_local",
+            "reduced_context",
+            "native_context"
+          ]
+        }
+      },
+      "flow": {
+        "archive": "frozen/evidence/inputs/logs_results_marrow_.zip",
+        "sha256": "b7ad6a1032785f3c5de7b68ae295ee9594fd8187d2ca99a48221aae74f168cc3",
+        "scales": {
+          "128": [
+            "geometry",
+            "local",
+            "joint",
+            "joint_align",
+            "joint_flow",
+            "joint_flow_noalign",
+            "joint_cfm",
+            "joint_gaussian",
+            "shifted"
+          ],
+          "256": [
+            "geometry",
+            "local",
+            "joint",
+            "joint_align",
+            "joint_flow",
+            "joint_flow_noalign",
+            "joint_cfm",
+            "joint_gaussian",
+            "shifted"
+          ]
+        }
+      }
+    }
+  },
+  "rows": 9960,
+  "summary_rows": 996,
+  "scope": "Retrospective, post-hoc method; no independent validation or new image training"
+}

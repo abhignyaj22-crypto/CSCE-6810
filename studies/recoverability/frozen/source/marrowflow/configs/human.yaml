@@ -1,0 +1,52 @@
+seed: 7
+synthetic: false
+device: cuda
+threads: 2
+folds: 5
+width: 64
+epochs: 40
+lr: 0.003
+weight_decay: 0.001
+ridge_alpha: 10
+log_every: 5
+samples: 64
+bootstrap: 10000
+data:
+  endpoints:
+  - MZB1
+  - IRF4
+  - SLAMF7
+  - TNFRSF17
+  scale_um: 128
+  patch_size: 32
+  panel: resources/shared336.json
+  signal_threshold: 0.15
+  min_signal_fraction: 0.05
+variants:
+  geometry:
+    view: geometry
+  local:
+    view: local
+  joint:
+    view: joint
+  shifted:
+    view: shifted
+  joint_align:
+    view: joint
+    alignment: 0.05
+  joint_flow:
+    view: joint
+    alignment: 0.05
+    flow: 0.1
+  joint_gaussian:
+    view: joint
+    alignment: 0.05
+    gaussian: 0.1
+  joint_cfm:
+    view: joint
+    alignment: 0.05
+    flow: 0.1
+    instantaneous: true
+  joint_flow_noalign:
+    view: joint
+    flow: 0.1

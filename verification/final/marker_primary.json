@@ -1,0 +1,10 @@
+{
+  "model": "SODT native local",
+  "n": 10,
+  "crps": 0.5852225472505317,
+  "empirical_crps": 0.5898447514420693,
+  "geometry_crps": 0.591853685396851,
+  "gain_empirical": 0.004622204191537582,
+  "gain_geometry": 0.006631138146319326,
+  "patients_improved": 8
+}

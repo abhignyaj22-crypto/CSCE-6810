@@ -1,0 +1,43 @@
+{
+  "latest_archive_sha256": "0db6a47beb5b2b73749eb6c94787859c97a4fa6ace4a64acc9eec70339672b0e",
+  "inputs": {
+    "logs_results_marrowfield.zip": {
+      "embedded_sha256": "0ab51baa82f63ec029c5af9258eb813bf2fda2ee9bb69ccbd281d39f6982a158",
+      "original_sha256": "0ab51baa82f63ec029c5af9258eb813bf2fda2ee9bb69ccbd281d39f6982a158",
+      "archive_binary_equal": true,
+      "included_files": 10,
+      "original_files": 10,
+      "matching_files": 10
+    },
+    "logs_results_marrow_.zip": {
+      "embedded_sha256": "b7ad6a1032785f3c5de7b68ae295ee9594fd8187d2ca99a48221aae74f168cc3",
+      "original_sha256": "b49a8df43b954d2511019bac369ef46192379b75c920c13559a2f4eb90b7e441",
+      "archive_binary_equal": false,
+      "included_files": 54,
+      "original_files": 115,
+      "matching_files": 54
+    }
+  },
+  "csv_comparison": {
+    "summary.csv": {
+      "rows": 24,
+      "max_abs_error": 2.220446049250313e-16
+    },
+    "oracle_summary.csv": {
+      "rows": 96,
+      "max_abs_error": 6.661338147750939e-16
+    },
+    "oracle_specimen.csv": {
+      "rows": 960,
+      "max_abs_error": 7.271960811294775e-15
+    },
+    "pair_summary.csv": {
+      "rows": 96,
+      "max_abs_error": 4.440892098500626e-16
+    },
+    "contrasts.csv": {
+      "rows": 240,
+      "max_abs_error": 2.0122792321330962e-16
+    }
+  }
+}

@@ -1,0 +1,48 @@
+[load] field rows=184,992 patients=10 folds=5 sha256=0ab51baa82f63ec029c5af9258eb813bf2fda2ee9bb69ccbd281d39f6982a158
+[pairs] field scale=128 IRF4 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 IRF4 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 IRF4 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 IRF4 distance=1024 patients=10 pairs=7,428
+[pairs] field scale=128 MZB1 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 MZB1 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 MZB1 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 MZB1 distance=1024 patients=10 pairs=7,428
+[pairs] field scale=128 SLAMF7 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 SLAMF7 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 SLAMF7 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 SLAMF7 distance=1024 patients=10 pairs=7,428
+[pairs] field scale=128 TNFRSF17 distance=128 patients=10 pairs=12,930
+[pairs] field scale=128 TNFRSF17 distance=256 patients=10 pairs=11,657
+[pairs] field scale=128 TNFRSF17 distance=512 patients=10 pairs=10,051
+[pairs] field scale=128 TNFRSF17 distance=1024 patients=10 pairs=7,428
+[load] flow rows=469,504 patients=10 folds=5 sha256=b7ad6a1032785f3c5de7b68ae295ee9594fd8187d2ca99a48221aae74f168cc3
+[match] 128 um cross-family target records=30,832
+[pairs] flow scale=128 IRF4 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 IRF4 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 IRF4 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 IRF4 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=128 MZB1 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 MZB1 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 MZB1 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 MZB1 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=128 SLAMF7 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 SLAMF7 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 SLAMF7 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 SLAMF7 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=128 TNFRSF17 distance=128 patients=10 pairs=12,930
+[pairs] flow scale=128 TNFRSF17 distance=256 patients=10 pairs=11,657
+[pairs] flow scale=128 TNFRSF17 distance=512 patients=10 pairs=10,051
+[pairs] flow scale=128 TNFRSF17 distance=1024 patients=10 pairs=7,428
+[pairs] flow scale=256 IRF4 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 IRF4 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 IRF4 distance=1024 patients=10 pairs=2,854
+[pairs] flow scale=256 MZB1 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 MZB1 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 MZB1 distance=1024 patients=10 pairs=2,854
+[pairs] flow scale=256 SLAMF7 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 SLAMF7 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 SLAMF7 distance=1024 patients=10 pairs=2,854
+[pairs] flow scale=256 TNFRSF17 distance=256 patients=10 pairs=4,217
+[pairs] flow scale=256 TNFRSF17 distance=512 patients=10 pairs=3,722
+[pairs] flow scale=256 TNFRSF17 distance=1024 patients=10 pairs=2,854
+[complete] patient_metrics=9,960 summary=996

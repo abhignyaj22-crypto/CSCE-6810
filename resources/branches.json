@@ -1,0 +1,15 @@
+{
+  "remote": "https://github.com/Abhignya-Jagathpally/marrowp.git",
+  "base": "research/geometric-field",
+  "branches": {
+    "cleanup/research-foundation": {"sha":"c7a3746e60164aa223feae92e84714f88a6971a3","files":354},
+    "main": {"sha":"67973775ecea306270cbd1f9d209f48e2bd38cea","files":379},
+    "research/biology": {"sha":"40c2a88bd7a3d660f9bab686c96d1d8ca72edfaf","files":363},
+    "research/contrastive": {"sha":"e8d745f04c44f5b5daf8209d612611e0a2b5c94c","files":356},
+    "research/evaluation": {"sha":"d4d4ed1cd77f736b13553e6483449fe6f2c3b6f5","files":356},
+    "research/geometric-field": {"sha":"a85e83a3387014b0d96f7e4ce201ff602c5be69b","files":396},
+    "research/human-multiscale": {"sha":"f6892c1892fa7d630e0dae1ba9073e21a78538ac","files":384},
+    "research/integration": {"sha":"5548a1e755e1a2696897a323e37bf5aaf2a054c5","files":374},
+    "research/meanflow": {"sha":"fcabe51e68a16d473b21d387a51b5a2934d780ba","files":356}
+  }
+}
